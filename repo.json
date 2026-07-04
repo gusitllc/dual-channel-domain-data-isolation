@@ -1,0 +1,14 @@
+{
+  "name": "dual-channel-domain-data-isolation",
+  "description": "Defensive publication: application-layer schema isolation that lexically denies foreign-schema references and re-admits cross-domain reads only through a mutation-free compiler that injects the authenticated-tenant predicate",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "data-isolation",
+    "security",
+    "sql",
+    "multi-tenant"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

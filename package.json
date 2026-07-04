@@ -1,0 +1,12 @@
+{
+  "name": "dual-channel-domain-data-isolation",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation of dual-channel domain data isolation: a write-side lexical foreign-schema deny applied to facade-emitted SQL, paired with a mutation-free read-side query compiler that structurally injects an authenticated-tenant predicate.",
+  "type": "commonjs",
+  "license": "AGPL-3.0-or-later",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "private": false,
+  "scripts": {
+    "selfcheck": "node src/example.js"
+  }
+}

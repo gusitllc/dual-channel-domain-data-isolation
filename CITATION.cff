@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Dual-Channel Domain Data-Isolation"
+abstract: >-
+  Defensive publication: application-layer schema isolation that lexically denies foreign-schema references and re-admits cross-domain reads only through a mutation-free compiler that injects the authenticated-tenant predicate. Published 2026-06-26 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-06-26"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive-publication
+  - prior-art
+  - data-isolation
+  - security
+  - sql
+  - multi-tenant
+repository-code: "https://github.com/gusitllc/dual-channel-domain-data-isolation"
